@@ -22,7 +22,7 @@ swagger_documentation() {
   "
 }
 
-pre_erlang_clean_compile() {
+post_erlang_clean_compile() {
   swagger_documentation
 
   # phoenix digest code in case you want to generate it.
