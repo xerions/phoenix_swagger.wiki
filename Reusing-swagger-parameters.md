@@ -1,5 +1,3 @@
-# Reusing swagger parameters
-
 When building an API it's can sometimes be common to have headers or parameters that are common to multiple actions. 
 
 ## Scenario
